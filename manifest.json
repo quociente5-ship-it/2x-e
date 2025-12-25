@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Dicionário Rápido",
+  "version": "1.0",
+  "description": "Consulta rápida de palavras em português",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "https://api.dicionario-aberto.net/*"
+  ]
+}

@@ -1,0 +1,59 @@
+body {
+  width: 280px;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 6px;
+  background: #2e8b57;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #256f46;
+}
+
+#resultado {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.palavra {
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.definicao {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+#creditos {
+  font-size: 11px;
+  color: #666;
+  text-align: center;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 10px 0;
+}
